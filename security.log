@@ -1,0 +1,5 @@
+2026-08-14 10:15:22 INFO User admin logged in
+2026-08-14 10:18:45 WARNING Failed login attempt from 192.168.1.10
+2026-08-14 10:20:11 ERROR Unauthorized access detected
+2026-08-14 10:25:30 INFO User guest logged in
+2026-08-14 10:30:05 CRITICAL Multiple failed login attempts
